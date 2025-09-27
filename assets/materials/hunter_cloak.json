@@ -1,0 +1,25 @@
+{
+    "name": "HunterCloakMaterial",
+    "shader": "pbr_shader",
+    "properties": {
+        "base_color_factor": {
+            "Vector4": [1.0, 1.0, 1.0, 1.0]
+        },
+        "metallic_factor": {
+            "Float": 0.7
+        },
+        "roughness_factor": {
+            "Float": 0.3
+        },
+        "emissive_factor": {
+            "Vector3": [0.0, 0.0, 0.0]
+        }
+    },
+    "textures": {
+        "albedo_map": "assets/textures/characters/hunter_cloak_albedo.png",
+        "normal_map": "assets/textures/characters/hunter_cloak_normal.png",
+        "metallic_map": "assets/textures/characters/hunter_cloak_metallic.png",
+        "roughness_map": "assets/textures/characters/hunter_cloak_roughness.png",
+        "emissive_map": "assets/textures/characters/hunter_cloak_emissive.png"
+    }
+}

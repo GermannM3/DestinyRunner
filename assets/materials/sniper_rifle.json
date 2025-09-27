@@ -1,0 +1,24 @@
+{
+    "name": "SniperRifleMaterial",
+    "shader": "pbr_shader",
+    "properties": {
+        "base_color_factor": {
+            "Vector4": [1.0, 1.0, 1.0, 1.0]
+        },
+        "metallic_factor": {
+            "Float": 0.9
+        },
+        "roughness_factor": {
+            "Float": 0.2
+        },
+        "emissive_factor": {
+            "Vector3": [0.0, 0.0, 0.0]
+        }
+    },
+    "textures": {
+        "albedo_map": "assets/textures/weapons/sniper_rifle_albedo.png",
+        "normal_map": "assets/textures/weapons/sniper_rifle_normal.png",
+        "metallic_map": "assets/textures/weapons/sniper_rifle_metallic.png",
+        "roughness_map": "assets/textures/weapons/sniper_rifle_roughness.png"
+    }
+}

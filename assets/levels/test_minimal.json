@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "schema": "KengaFPSSceneV0",
+    "version": "0.1.0",
+    "name": "Test Minimal Level"
+  },
+  "render": {
+    "clearColor": [1.0, 0.0, 0.0, 1.0]
+  },
+  "player": {
+    "spawn": [0.0, 2.0, 5.0],
+    "yaw": 0.0,
+    "pitch": 0.0,
+    "move": {
+      "speed": 4.0,
+      "run": 8.0
+    }
+  },
+  "level": {
+    "boxes": [
+      {
+        "pos": [0.0, 0.0, 0.0],
+        "size": [20.0, 1.0, 20.0],
+        "rotY": 0.0,
+        "color": [0.5, 0.5, 0.5],
+        "texture": "floor.png"
+      },
+      {
+        "pos": [0.0, 2.0, -5.0],
+        "size": [2.0, 4.0, 2.0],
+        "rotY": 0.0,
+        "color": [1.0, 0.0, 0.0],
+        "texture": "wall.png"
+      }
+    ],
+    "meshes": []
+  },
+  "lights": [
+    {
+      "kind": "directional",
+      "position": [1.0, -1.0, 1.0],
+      "color": [1.0, 1.0, 1.0],
+      "intensity": 1.0
+    }
+  ],
+  "weapons": [],
+  "particles": [],
+  "enemies": [],
+  "triggers": [],
+  "goals": {
+    "r#type": "none",
+    "point": [0.0, 0.0, 0.0]
+  }
+}

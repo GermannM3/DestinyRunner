@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "schema": "KengaFPSSceneV0",
+    "version": "0.1.0",
+    "name": "Destiny Runner - Level 1: The Fallen Temple"
+  },
+  "render": {
+    "clearColor": [0.1, 0.05, 0.2, 1.0]
+  },
+  "player": {
+    "spawn": [0.0, 3.0, 10.0],
+    "yaw": 0.0,
+    "pitch": -0.3,
+    "move": {
+      "speed": 6.0,
+      "run": 12.0
+    }
+  },
+  "level": {
+    "boxes": [
+      {
+        "pos": [0.0, -1.0, 0.0],
+        "size": [50.0, 2.0, 50.0],
+        "rotY": 0.0,
+        "color": [0.3, 0.3, 0.3],
+        "texture": "floor.png"
+      },
+      {
+        "pos": [-8.0, 1.0, 0.0],
+        "size": [2.0, 2.0, 16.0],
+        "rotY": 0.0,
+        "color": [0.5, 0.3, 0.1],
+        "texture": "wall.png"
+      },
+      {
+        "pos": [8.0, 1.0, 0.0],
+        "size": [2.0, 2.0, 16.0],
+        "rotY": 0.0,
+        "color": [0.5, 0.3, 0.1],
+        "texture": "wall.png"
+      },
+      {
+        "pos": [0.0, 1.0, -8.0],
+        "size": [16.0, 2.0, 2.0],
+        "rotY": 0.0,
+        "color": [0.5, 0.3, 0.1],
+        "texture": "wall.png"
+      },
+      {
+        "pos": [0.0, 3.0, -12.0],
+        "size": [8.0, 0.5, 8.0],
+        "rotY": 0.0,
+        "color": [0.4, 0.6, 0.8],
+        "texture": "platform.png"
+      },
+      {
+        "pos": [-6.0, 5.0, -18.0],
+        "size": [6.0, 0.5, 6.0],
+        "rotY": 0.0,
+        "color": [0.6, 0.4, 0.8],
+        "texture": "platform.png"
+      },
+      {
+        "pos": [6.0, 7.0, -24.0],
+        "size": [6.0, 0.5, 6.0],
+        "rotY": 0.0,
+        "color": [0.8, 0.4, 0.6],
+        "texture": "platform.png"
+      },
+      {
+        "pos": [0.0, 4.0, -30.0],
+        "size": [4.0, 8.0, 4.0],
+        "rotY": 0.0,
+        "color": [1.0, 0.2, 0.2],
+        "texture": "boss_platform.png"
+      },
+      {
+        "pos": [-12.0, 2.0, -15.0],
+        "size": [3.0, 4.0, 3.0],
+        "rotY": 0.0,
+        "color": [0.8, 0.8, 0.2],
+        "texture": "pillar.png"
+      },
+      {
+        "pos": [12.0, 2.0, -15.0],
+        "size": [3.0, 4.0, 3.0],
+        "rotY": 0.0,
+        "color": [0.8, 0.8, 0.2],
+        "texture": "pillar.png"
+      },
+      {
+        "pos": [0.0, 2.0, -20.0],
+        "size": [2.0, 6.0, 2.0],
+        "rotY": 0.0,
+        "color": [0.6, 0.6, 0.8],
+        "texture": "obelisk.png"
+      }
+    ],
+    "meshes": []
+  },
+  "lights": [
+    {
+      "kind": "directional",
+      "position": [1.0, -1.0, 1.0],
+      "color": [1.0, 0.9, 0.8],
+      "intensity": 0.8
+    },
+    {
+      "kind": "point",
+      "position": [0.0, 8.0, -30.0],
+      "color": [1.0, 0.2, 0.2],
+      "intensity": 2.0
+    },
+    {
+      "kind": "point",
+      "position": [-10.0, 3.0, 0.0],
+      "color": [0.2, 1.0, 0.2],
+      "intensity": 1.5
+    },
+    {
+      "kind": "point",
+      "position": [10.0, 3.0, 0.0],
+      "color": [0.2, 0.2, 1.0],
+      "intensity": 1.5
+    }
+  ],
+  "weapons": [
+    {
+      "id": "auto_rifle",
+      "kind": "hitscan",
+      "damage": 25.0,
+      "rate": 8.0,
+      "spread": 0.02
+    }
+  ],
+  "particles": [
+    {
+      "position": [0.0, 5.0, -30.0],
+      "color": [1.0, 0.5, 0.0],
+      "count": 50,
+      "lifetime": 2.0,
+      "speed": 2.0,
+      "spread": 1.0
+    }
+  ],
+  "enemies": [
+    {
+      "kind": "basic",
+      "spawn": [-10.0, 1.0, 0.0],
+      "patrol": [
+        [-10.0, 1.0, -5.0],
+        [-10.0, 1.0, 5.0]
+      ]
+    },
+    {
+      "kind": "basic",
+      "spawn": [10.0, 1.0, 0.0],
+      "patrol": [
+        [10.0, 1.0, -5.0],
+        [10.0, 1.0, 5.0]
+      ]
+    },
+    {
+      "kind": "flying",
+      "spawn": [0.0, 5.0, -15.0]
+    }
+  ],
+  "triggers": [
+    {
+      "pos": [0.0, 2.0, -35.0],
+      "size": [2.0, 2.0, 2.0],
+      "onEnter": "boss_fight_start"
+    }
+  ],
+  "goals": {
+    "r#type": "defeat_boss",
+    "point": [0.0, 6.0, -30.0],
+    "description": "Destroy the Fallen Captain boss"
+  }
+}

@@ -1,0 +1,25 @@
+{
+    "name": "WarlockRobesMaterial",
+    "shader": "pbr_shader",
+    "properties": {
+        "base_color_factor": {
+            "Vector4": [1.0, 1.0, 1.0, 1.0]
+        },
+        "metallic_factor": {
+            "Float": 0.2
+        },
+        "roughness_factor": {
+            "Float": 0.8
+        },
+        "emissive_factor": {
+            "Vector3": [0.2, 0.0, 0.2]
+        }
+    },
+    "textures": {
+        "albedo_map": "assets/textures/characters/warlock_robes_albedo.png",
+        "normal_map": "assets/textures/characters/warlock_robes_normal.png",
+        "metallic_map": "assets/textures/characters/warlock_robes_metallic.png",
+        "roughness_map": "assets/textures/characters/warlock_robes_roughness.png",
+        "emissive_map": "assets/textures/characters/warlock_robes_emissive.png"
+    }
+}

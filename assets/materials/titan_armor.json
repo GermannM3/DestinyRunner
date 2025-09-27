@@ -1,0 +1,25 @@
+{
+    "name": "TitanArmorMaterial",
+    "shader": "pbr_shader",
+    "properties": {
+        "base_color_factor": {
+            "Vector4": [1.0, 1.0, 1.0, 1.0]
+        },
+        "metallic_factor": {
+            "Float": 1.0
+        },
+        "roughness_factor": {
+            "Float": 0.5
+        },
+        "emissive_factor": {
+            "Vector3": [0.1, 0.1, 0.1]
+        }
+    },
+    "textures": {
+        "albedo_map": "assets/textures/characters/titan_armor_albedo.png",
+        "normal_map": "assets/textures/characters/titan_armor_normal.png",
+        "metallic_map": "assets/textures/characters/titan_armor_metallic.png",
+        "roughness_map": "assets/textures/characters/titan_armor_roughness.png",
+        "emissive_map": "assets/textures/characters/titan_armor_emissive.png"
+    }
+}

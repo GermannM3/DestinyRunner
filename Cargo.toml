@@ -1,0 +1,58 @@
+[package]
+name = "destiny-runner"
+version = "0.1.0"
+edition = "2021"
+description = "Destiny Runner - A Destiny-inspired platformer game with high-quality graphics"
+authors = ["MiniMax Agent"]
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# KengaAI Engine SDK
+kengaai-fps = { version = "0.1.0" }
+kengaai-model-loader = { version = "0.1.0" }
+kengaai-scene-fps = { version = "0.1.0" }
+
+# WebAssembly
+wasm-bindgen = "0.2.92"
+js-sys = "0.3.78"
+web-sys = { version = "0.3.81", features = [
+    "console",
+    "Window",
+    "HtmlCanvasElement",
+    "WebGlRenderingContext",
+    "WebGl2RenderingContext"
+] }
+console_error_panic_hook = "0.1.7"
+wee_alloc = "0.4.5"
+
+# Utilities
+serde = { version = "1.0.222", features = ["derive"] }
+serde_json = "1.0.120"
+rand = "0.8.5"
+glam = "0.28.0"
+log = "0.4.21"
+wasm-logger = "0.2.0"
+getrandom = { version = "0.2.16", features = ["js"] }
+
+# Math and Collections
+indexmap = "2.2.0"
+hashbrown = "0.14.5"
+rapier3d = "0.18.0"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[profile.dev]
+opt-level = 0
+debug = true
+
+[patch.crates-io]
+kengaai-fps = { path = "/home/germannm/KengaAI_Engine/crates/fps" }
+kengaai-model-loader = { path = "/home/germannm/KengaAI_Engine/crates/model_loader" }
+kengaai-scene-fps = { path = "/home/germannm/KengaAI_Engine/crates/scene_fps" }

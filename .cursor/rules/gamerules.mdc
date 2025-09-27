@@ -1,0 +1,111 @@
+description: Destiny Runner - A Destiny-inspired platformer game with high-quality graphics
+globs:
+  - "**/*.rs"
+  - "**/*.toml"
+  - "**/*.md"
+  - "assets/**/*"
+alwaysApply: true
+
+# Destiny Runner Game Rules
+
+## Game Overview
+Destiny Runner is a platformer game inspired by Destiny 2 episodes with high-quality graphics, character models, weapons, textures, and locations. The game features character selection at the beginning with Titan, Warlock, and Hunter classes, each with unique abilities.
+
+## Game Engine
+- Built with KengaAI Engine SDK (Rust)
+- FPS capabilities using kengaai-fps crate
+- Model loading with kengaai-model-loader crate
+- Scene management with kengaai-scene-fps crate
+- Comparable quality to Unity and Unreal Engine
+
+## Character Classes
+
+### Titan
+- Heavy armor class focused on defense and close combat
+- Abilities:
+  - Shield bash: Knock back enemies in melee range
+  - Barrier shield: Temporary damage absorption
+  - Thunder clap: Area damage shockwave
+
+### Warlock
+- Magic-based class with versatile abilities
+- Abilities:
+  - Nova bomb: Explosive energy projectile
+  - Healing rift: Restores health over time
+  - Blink: Short-range teleportation
+
+### Hunter
+- Agile class focused on mobility and precision
+- Abilities:
+  - Triple jump: Enhanced aerial mobility
+  - Stealth cloak: Temporary invisibility
+  - Precision strike: Enhanced damage critical hits
+
+## Game World
+
+### Level Structure
+- First level is implemented (verification needed)
+- Sci-fi environments inspired by Destiny universe
+- Multiple zones with unique visual themes
+- Vertical platforming elements
+
+### Visual Style
+- High-quality character models
+- Detailed weapon designs
+- Environment textures matching Destiny aesthetic
+- Dynamic lighting effects
+- Particle systems for abilities and effects
+
+## Combat System
+
+### Enemies
+- Various enemy types with unique behaviors
+- Ranged and melee enemy variants
+- Boss encounters with complex patterns
+- Enemy AI with patrol and combat states
+
+### Weapons
+- Primary weapons (Auto Rifle, Pulse Rifle, etc.)
+- Special weapons (Sniper, Shotgun, etc.)
+- Heavy weapons (Rocket Launcher, Sword, etc.)
+- Weapon drop system with rarity tiers
+
+## Technical Requirements
+
+### Models
+- Character models with animations
+- Weapon models with firing effects
+- Environmental props and structures
+- Enemy models with unique designs
+
+### Textures
+- PBR (Physically Based Rendering) materials
+- High-resolution textures for key assets
+- Normal maps for surface details
+- Emissive materials for energy effects
+
+### Performance
+- Stable frame rate on target platforms
+- Efficient memory management
+- Level of detail (LOD) systems
+- Occlusion culling
+
+## Development Guidelines
+
+### Code Structure
+- Modular Rust codebase
+- Separation of game logic and engine code
+- Clear component-based architecture
+- Comprehensive error handling
+
+### Asset Pipeline
+- Consistent naming conventions
+- Proper asset organization
+- Version control for binary assets
+- Automated build processes
+
+### Testing
+- Unit tests for game systems
+- Integration tests for complex interactions
+- Performance benchmarks
+- Visual regression tests

@@ -1,0 +1,34 @@
+[2025-09-14T20:04:17Z INFO  destiny_runner] 🎮 DESTINY RUNNER - Платформер в стиле Destiny 2
+[2025-09-14T20:04:17Z INFO  destiny_runner] 📁 Загрузка уровня: assets/levels/test_minimal.json
+[2025-09-14T20:04:17Z ERROR destiny_runner] ❌ Ошибка загрузки уровня: parse scene json
+    
+    Caused by:
+        missing field `point` at line 50 column 13
+    
+    Stack backtrace:
+       0: <E as anyhow::context::ext::StdError>::ext_context
+       1: kengaai_scene_fps::load_scene
+       2: destiny_runner::main
+       3: std::sys::backtrace::__rust_begin_short_backtrace
+       4: std::rt::lang_start::{{closure}}
+       5: std::rt::lang_start_internal
+       6: main
+       7: <unknown>
+       8: __libc_start_main
+       9: _start
+Error: parse scene json
+
+Caused by:
+    missing field `point` at line 50 column 13
+
+Stack backtrace:
+   0: <E as anyhow::context::ext::StdError>::ext_context
+   1: kengaai_scene_fps::load_scene
+   2: destiny_runner::main
+   3: std::sys::backtrace::__rust_begin_short_backtrace
+   4: std::rt::lang_start::{{closure}}
+   5: std::rt::lang_start_internal
+   6: main
+   7: <unknown>
+   8: __libc_start_main
+   9: _start
